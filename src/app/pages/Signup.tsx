@@ -44,8 +44,8 @@ export function Signup() {
         return;
       }
 
-      toast.success('Account created! Please sign in.');
-      navigate('/');
+      toast.success('Account created!');
+      navigate('/city-builder');
     } catch (error: any) {
       console.error('Signup error:', error);
       toast.error(error.message || 'Failed to create account');

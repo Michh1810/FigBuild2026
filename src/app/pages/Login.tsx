@@ -42,7 +42,7 @@ export function Login() {
         localStorage.setItem('user_id', data.user.id);
         
         toast.success('Welcome back!');
-        navigate('/dashboard');
+        navigate('/city-builder');
       } else {
         toast.error('Login failed - no session created');
         setLoading(false);

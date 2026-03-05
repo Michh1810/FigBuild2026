@@ -5,6 +5,7 @@ import { Dashboard } from "./pages/Dashboard";
 import { LocationSetup } from "./pages/LocationSetup";
 import { VoiceMessages } from "./pages/VoiceMessages";
 import { FamilySettings } from "./pages/FamilySettings";
+import { CityBuilder } from "./pages/CityBuilder";
 
 export const router = createBrowserRouter([
   {
@@ -30,5 +31,9 @@ export const router = createBrowserRouter([
   {
     path: "/family",
     Component: FamilySettings,
+  },
+  {
+    path: "/city-builder",
+    Component: CityBuilder,
   },
 ]);
